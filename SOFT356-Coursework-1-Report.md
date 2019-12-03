@@ -1,7 +1,7 @@
 # SOFT356 Model Loader Report
 
 ## Tools and Versions used
-When it came to doing the model loader I used Visual Studio 2019 as this is the version I have been using for the past year so I am familiar with this version of the tool. And for the development of the OpenGL side I used OpenGL 4.0 as I felt like this would have all of the functionality I would need to get most of the work done.
+When it came to doing the model loader I used Visual Studio 2019 as this is the version I have been using for the past year so I am familiar with this version of the tool. And for the development of the OpenGL side I used OpenGL 4.5.0 as I felt like this would have all of the functionality I would need to get most of the work done.
 
 ## How to use the program
 To use the program, I have made you simply start the program and then in the console window type in the file path of the object you’d like to load. For example, one file path would be “Media\creeper\creeper.obj” (without quotation marks) and this will begin the loading of the creeper .obj file with all of the textures.
@@ -10,7 +10,9 @@ Before the object is rendered you’ll need to enter in the model scale size for
 
 After loading the model, you can then rotate the model by using the W, A, S, D keys and this will rotate the model. You can also adjust the scale once it has loaded by using the X and Z keys. The Z key is used to increase the scale and then the X key is used to reduce the scale size. There is a limit on the zoom out function due to the fact that if the user zooms out too much the model becomes inverted so the limiter stops this from happening.
 
-The final feature is once the model is loaded if you press the T key you'll be able to change the texture and the model will draw in polygon mode. Once this has been pressed you can re-apply the texture by pressing the R key and this will stop the model showing in polygon mode and will draw the full textures.
+Another feature is once the model is loaded if you press the T key you'll be able to change the texture and the model will draw in polygon mode. Once this has been pressed you can re-apply the texture by pressing the R key and this will stop the model showing in polygon mode and will draw the full textures.
+
+The final feature is you can clear a model from the scene by pressing the L key. After pressing this button this will delete the model in the second buffer so it will no longer be shown in the scene. This means that the model in the first buffer will be the only one displaying. However, you can also remove this one by pressing the M key and this will have the same results as pressing the L key. If you have pressed both buttons one after another there will be no more models displaying in the scene.
 
 After you are done with the program you can press the Q key and this will terminate the program and after that the OpenGL window will close. Then just press any key on the keyboard to close the console window.
 
@@ -21,5 +23,5 @@ After all of that the next major function is called and that is the loadOBJ func
 
 The next step is to push the data from the vectors into buffers that will store the data ready for OpenGL to draw it as OpenGL only draws data from these buffers. So the vertices data gets passed into one buffer and the UV data gets passed into another separate buffer and they are then both drawn at the same time by the same drawArrays() function. And to draw a second model in the scene the same approach is used just with different buffers with different IDs and different data being passed into it.
 
-For the loader that pretty much sums up how it all works. However, a few side notes being that the loader can only load .obj files and cannot process any other types of file but can successfully load all of the test obj files. And there are multiple models that can be loaded i.e. the creeper and the boat can be loaded into the same scene. But the scale is off so you’ll have to zoom in/out to see both the models in turn but they are both in the same scene.
+For the loader that pretty much sums up how it all works. However, a few side notes being that the loader can only load .obj files and cannot process any other types of file but can successfully load all of the test obj files. And there are multiple models that can be loaded i.e. the creeper and the boat can be loaded into the same scene. But the scale is off so you’ll have to zoom in/out to see both the models in turn but they are both in the same scene. The final side note is that the program can load the pouf with another object but if you load the creeper model and the pouf the pouf will be inside of the creeper model. You'll be able to see the pouf if you switch the texture to polygon mode or rotate the the object to see the top of the pouf.
 
