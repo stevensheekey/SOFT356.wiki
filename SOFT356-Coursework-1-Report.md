@@ -4,7 +4,7 @@
 When it came to doing the model loader I used Visual Studio 2019 as this is the version I have been using for the past year so I am familiar with this version of the tool. And for the development of the OpenGL side I used OpenGL 4.5.0 as I felt like this would have all of the functionality I would need to get most of the work done.
 
 ## How to use the program
-To use the program, I have made you simply start the program and then in the console window type in the file path of the object you’d like to load. For example, one file path would be “Media\creeper\creeper.obj” (without quotation marks) and this will begin the loading of the creeper .obj file with all of the textures.
+To use the program, I have made you simply start the program and then in the console window type in the file path of the object you’d like to load. For example, one file path would be “Media\creeper\creeper.obj” (without quotation marks) and this will begin the loading of the creeper .obj file with all of the textures. Other files include "Media\boat\boat.obj" and "Media\pouf\pouf.obj".
 
 Before the object is rendered you’ll need to enter in the model scale size for example the best size for the creeper model is a scale size of 2 and for the boat obj file the best scale size is 0.01. After entering the scale size, the model will begin to load and render and after a few seconds it will appear on the screen.
 
